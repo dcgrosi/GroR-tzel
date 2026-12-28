@@ -1,2 +1,2 @@
-cd /workspace/github__dcgrosi__GroR-tzel
-git push origin main# GroR-tzel
+# GroRsetzelcd /workspace/github__dcgrosi__GroRaetzel
+git push origin main
