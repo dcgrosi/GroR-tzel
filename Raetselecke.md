@@ -35,3 +35,8 @@ Willkommen in der Rätselecke von GroTeck. Die Aufgaben sind als einzelne Bauste
 
 `29.12.2026	GroRätsel – Eigene Rätselecke	Navi	GroTeck Hausmeisterservice	Forschung`
 Dennis Christian Großer · ORCID 0009-0001-0727-9505
+
+
+## Fachübergreifende Rätsel – mehr als Mathematik
+
+[Alle 27 öffentlichen Wissenschaftsbereiche einzeln auswählen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fachregister.md) · [351 Fachpaarfragen mit Originalbezug und Prüfstatus](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Darunter Physik, Chemie, Biologie, Philosophie, Astronomie, Psychologie und weitere Fachbereiche. Es handelt sich um Arbeitsfragen und Suchbezüge, nicht um 351 bestätigte Lösungen. Weitere interne Originalfragen bleiben separat.
