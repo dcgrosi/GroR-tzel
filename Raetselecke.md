@@ -50,12 +50,12 @@ Dennis Christian Großer · ORCID 0009-0001-0727-9505
 - **R-01:** Additivität endlicher Kardinalitäten; Inklusions-Exklusions-Prinzip.
 - **R-02:** Goldener Schnitt; regelmäßiges Fünfeck; geometrische Konstruktion.
 - **R-03:** Spiegelung (Involution); Fixpunkt; arithmetisches Mittel.
-- **R-04:** Injektivität; Linksinverse; Umkehrabbildung auf dem Bild.
-- **R-05:** Kürzester Weg; gewichteter Cayley-Graph und Wortmetrik.
+- **R-04:** Injektivität und Linksinverse auf dem Bild; Umkehrabbildung.
+- **R-05:** Kürzestes Erzeugerwort für die inverse Permutation; gewichteter Cayley-Graph (Permutationen als Knoten).
 - **R-06:** Dynamische Systeme; räumliche Einbettung; Helix/Doppelhelix; Rückkopplung.
 - **R-07:** Euklidischer Algorithmus; Teilerfremdheit; ABC-Vermutung.
 - **R-08:** Semantische Zuordnung; Positionsindex; Definitionsfrage.
-- **U01:** Faser-Kriterium; Faktorisierung einer Zielfunktion.
+- **U01:** Faktorisierung der Zielfrage durch die Darstellung; Konstanz auf den Fasern.
 - **U02:** Additive Mengenfunktion; normiertes Zählmaß; Inklusions-Exklusions-Prinzip.
 - **U03:** Urbild/Faser einer Abbildung; Existenz und Eindeutigkeit; Zusatzinformation.
 - **U04:** Graphisomorphie; Isomorphie relationaler Strukturen; Struktur- und Invariantenerhalt.
