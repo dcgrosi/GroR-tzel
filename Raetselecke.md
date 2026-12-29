@@ -61,3 +61,8 @@ Dennis Christian Großer · ORCID 0009-0001-0727-9505
 - **U04:** Graphisomorphie; Isomorphie relationaler Strukturen; Struktur- und Invariantenerhalt.
 
 Die Fachbegriffe sind Suchbezüge, keine Umbenennung der eigenen Fragen oder Behauptung neuer Entdeckungen. Vollständiger [offener Forschungswegweiser](Offene-Forschungsfragen.md#fachnamen-und-suchbegriffe-zu-den-eigenen-rätseln).
+
+
+## Formaler Nachtrag vom 29.12.2026
+
+[34 geprüfte Lean-Deklarationen in vier Dateien](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroEigeneRaetsel-Lean.md) (einschließlich Hilfssätze) sind nach Dennis’ Freigabe mit [PR #80](https://github.com/dcgrosi/GroTeckMathe/pull/80) veröffentlicht. Der [vollständige Prüflauf #113](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52588153752) war erfolgreich. Formal: gewichtetes Erzeugerwort für die inverse Permutation (R-05 im definierten Modell), minimales Zusatzalphabet bei vollständig enumerierten Fasern (R-04/U01/U03) und weitere begrenzte Teilantworten. Die ursprünglichen allgemeinen Fragen bleiben in ihren weitergehenden Grenzen offen; keine 34 gelösten Rätsel oder externen Fachabnahmen behauptet.
