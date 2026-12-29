@@ -93,3 +93,26 @@ Status: offen · Teilantwort · Modell/Entwurf · Gegenbeispiel · formal im Mod
 
 29.12.2026	GT-OFFEN-2912	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Öffentlich freigegeben; Fragen bleiben offen
 Dennis Christian Großer · ORCID 0009-0001-0727-9505
+
+## Fachnamen und Suchbegriffe zu den eigenen Rätseln
+
+Die Gro-Namen und Originalkennungen bleiben unverändert. Die folgenden etablierten Fachbegriffe bezeichnen die jeweilige Suchrichtung, nicht automatisch ein identisches, bereits vollständig gelöstes oder anerkannt neues Problem. Die sechs Millennium-Probleme und die weiteren benannten Vermutungen werden unter ihren üblichen Fachnamen geführt.
+
+| Arbeitskennung | Fachname bzw. fachlicher Suchbezug |
+|---|---|
+| [R-01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-01/README.md) | Additivität endlicher Kardinalitäten; Inklusions-Exklusions-Prinzip |
+| [R-02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-02/README.md) | Goldener Schnitt; regelmäßiges Fünfeck; geometrische Konstruktion |
+| [R-03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-03/README.md) | Spiegelung (Involution); Fixpunkt; arithmetisches Mittel |
+| [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-04/README.md) | Injektivität; Linksinverse; Umkehrabbildung auf dem Bild |
+| [R-05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-05/README.md) | Kürzester Weg; gewichteter Cayley-Graph und Wortmetrik |
+| [R-06](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-06/README.md) | Dynamische Systeme; räumliche Einbettung; Helix/Doppelhelix; Rückkopplung |
+| [R-07](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-07/README.md) | Euklidischer Algorithmus; Teilerfremdheit; ABC-Vermutung |
+| [R-08](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-08/README.md) | Semantische Zuordnung; Positionsindex; Definitionsfrage |
+| [U01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U01/README.md) | Faser-Kriterium; Faktorisierung einer Zielfunktion |
+| [U02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U02/README.md) | Additive Mengenfunktion; normiertes Zählmaß; Inklusions-Exklusions-Prinzip |
+| [U03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U03/README.md) | Urbild/Faser einer Abbildung; Existenz und Eindeutigkeit; Zusatzinformation |
+| [U04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U04/README.md) | Graphisomorphie; Isomorphie relationaler Strukturen; Struktur- und Invariantenerhalt |
+
+Für die 31 Querfragen sind beide Fachgebiete bereits einzeln benannt; eine fachliche Gleichsetzung oder bestätigte Wechselwirkung wird nicht aus der Benennung abgeleitet.
+
+29.12.2026 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · Fachbegriffe als Suchbezug ergänzt; Prüfstatus unverändert.
