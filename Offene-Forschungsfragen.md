@@ -121,3 +121,8 @@ Für die 31 Querfragen sind beide Fachgebiete bereits einzeln benannt; eine fach
 ## Formaler Nachtrag vom 29.12.2026
 
 [34 geprüfte Lean-Deklarationen in vier Dateien](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroEigeneRaetsel-Lean.md) (einschließlich Hilfssätze) sind nach Dennis’ Freigabe mit [PR #80](https://github.com/dcgrosi/GroTeckMathe/pull/80) veröffentlicht. Der [vollständige Prüflauf #113](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52588153752) war erfolgreich. Formal: gewichtetes Erzeugerwort für die inverse Permutation (R-05 im definierten Modell), minimales Zusatzalphabet bei vollständig enumerierten Fasern (R-04/U01/U03) und weitere begrenzte Teilantworten. Die ursprünglichen allgemeinen Fragen bleiben in ihren weitergehenden Grenzen offen; keine 34 gelösten Rätsel oder externen Fachabnahmen behauptet.
+
+
+## Aktueller Prüfanschluss 29.12.2026 (PR #81)
+
+[Freigegebener Ketten-Schatten-Nachtrag mit Fachbegriffen, Prüfgrenzen und Rückwegen](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md#nachtrag-29122026--ketten-und-schatten-pr-81). 34/34 Lean-Dateien im Hauptzweig geprüft; keine allgemeine Rätsellösung und kein geänderter Offenstatus. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial.
