@@ -66,3 +66,16 @@ Die Fachbegriffe sind Suchbezüge, keine Umbenennung der eigenen Fragen oder Beh
 ## Formaler Nachtrag vom 29.12.2026
 
 [34 geprüfte Lean-Deklarationen in vier Dateien](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroEigeneRaetsel-Lean.md) (einschließlich Hilfssätze) sind nach Dennis’ Freigabe mit [PR #80](https://github.com/dcgrosi/GroTeckMathe/pull/80) veröffentlicht. Der [vollständige Prüflauf #113](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52588153752) war erfolgreich. Formal: gewichtetes Erzeugerwort für die inverse Permutation (R-05 im definierten Modell), minimales Zusatzalphabet bei vollständig enumerierten Fasern (R-04/U01/U03) und weitere begrenzte Teilantworten. Die ursprünglichen allgemeinen Fragen bleiben in ihren weitergehenden Grenzen offen; keine 34 gelösten Rätsel oder externen Fachabnahmen behauptet.
+
+
+## Nachtrag 29.12.2026 – Ketten und Schatten (PR #81)
+
+29.12.2026	GT-KETTEN-SCHATTEN-LEAN-2912-PR81	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Rätsel-Prüfstand
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+[GroKettenSchatten.lean](https://github.com/dcgrosi/GroTeckMathe/blob/6844ee7ef56f1cdd049600d883de77d515e6512c/GroKettenSchatten.lean) · [PR #81](https://github.com/dcgrosi/GroTeckMathe/pull/81) · [Hauptzweig-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52606723650): 34/34 Lean-Dateien erfolgreich; fünf neue Satzdeklarationen (vier ursprüngliche Aussagen und ein Hilfssatz). Plus-/Minusketten und ihre vorzeichenerhaltenden Schatten spiegeln sich exakt; die 24er/72er-Sätze bestätigen Listen-Spiegelung, nicht minimale Perioden. Fachanschlüsse: rekursive Folgen, Symmetrie, Invarianten; R-04/U01/U03/R-06 als Suchbezüge, nicht als neue allgemeine Lösungen. Keine neue fachliche Abnahme oder Freigabe privater Quellen.
+
+Rückweg: [GroRätsel](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Mathe-Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) · [Hausmeisterservice](https://groteck.de/).
+
+29.12.2026	GT-KETTEN-SCHATTEN-LEAN-2912-PR81	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Hauptzweig-Prüfung bestätigt; offene Fragen unverändert
