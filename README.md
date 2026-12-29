@@ -27,3 +27,6 @@ Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009
 ## [Die eigene Rätselecke öffnen](Raetselecke.md)
 
 12 eigene R- und U-Arbeitskennungen als einzelne anklickbare Rätsel mit ihrem tatsächlichen Prüfstatus. Weitere Prüffälle und die Allgemeine Forschungsfrage sind über die bereits öffentlichen Originale erreichbar. Freigegeben durch Dennis am 29.12.2026.
+
+
+[GroUniversalformel – freigegebener Forschungsverbund](https://github.com/dcgrosi/GroTeckMathe/tree/main/Forschungsverbund): 34 Fachmodule, sieben Millennium-Arbeitsmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Prüfungen und Box-1-Übersetzungstabelle. Keine allgemeine Lösung eines offenen Millennium-Problems; [Basisbericht DOI](https://doi.org/10.5281/zenodo.25754389) · [ORCID Dennis Christian Großer](https://orcid.org/0009-0001-0727-9505).
