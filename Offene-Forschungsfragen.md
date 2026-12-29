@@ -103,12 +103,12 @@ Die Gro-Namen und Originalkennungen bleiben unverändert. Die folgenden etablier
 | [R-01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-01/README.md) | Additivität endlicher Kardinalitäten; Inklusions-Exklusions-Prinzip |
 | [R-02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-02/README.md) | Goldener Schnitt; regelmäßiges Fünfeck; geometrische Konstruktion |
 | [R-03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-03/README.md) | Spiegelung (Involution); Fixpunkt; arithmetisches Mittel |
-| [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-04/README.md) | Injektivität; Linksinverse; Umkehrabbildung auf dem Bild |
-| [R-05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-05/README.md) | Kürzester Weg; gewichteter Cayley-Graph und Wortmetrik |
+| [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-04/README.md) | Injektivität und Linksinverse auf dem Bild; Umkehrabbildung |
+| [R-05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-05/README.md) | Kürzestes Erzeugerwort für die inverse Permutation; gewichteter Cayley-Graph (Permutationen als Knoten) |
 | [R-06](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-06/README.md) | Dynamische Systeme; räumliche Einbettung; Helix/Doppelhelix; Rückkopplung |
 | [R-07](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-07/README.md) | Euklidischer Algorithmus; Teilerfremdheit; ABC-Vermutung |
 | [R-08](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-08/README.md) | Semantische Zuordnung; Positionsindex; Definitionsfrage |
-| [U01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U01/README.md) | Faser-Kriterium; Faktorisierung einer Zielfunktion |
+| [U01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U01/README.md) | Faktorisierung der Zielfrage durch die Darstellung; Konstanz auf den Fasern |
 | [U02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U02/README.md) | Additive Mengenfunktion; normiertes Zählmaß; Inklusions-Exklusions-Prinzip |
 | [U03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U03/README.md) | Urbild/Faser einer Abbildung; Existenz und Eindeutigkeit; Zusatzinformation |
 | [U04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U04/README.md) | Graphisomorphie; Isomorphie relationaler Strukturen; Struktur- und Invariantenerhalt |
