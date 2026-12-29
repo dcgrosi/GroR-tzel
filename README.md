@@ -30,3 +30,8 @@ Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009
 
 
 [GroUniversalformel – freigegebener Forschungsverbund](https://github.com/dcgrosi/GroTeckMathe/tree/main/Forschungsverbund): 34 Fachmodule, sieben Millennium-Arbeitsmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Prüfungen und Box-1-Übersetzungstabelle. Keine allgemeine Lösung eines offenen Millennium-Problems; [Basisbericht DOI](https://doi.org/10.5281/zenodo.25754389) · [ORCID Dennis Christian Großer](https://orcid.org/0009-0001-0727-9505).
+
+
+## [Offene Forschungsfragen – zum Mitforschen](Offene-Forschungsfragen.md)
+
+Sechs Millennium-Arbeitsfragen ohne beanspruchte Lösung, zwölf eigene Arbeitskennungen mit offenen Kernen, 31 ausdrücklich offene fachübergreifende Querfragen und weitere bisher öffentlich dokumentierte Ansätze. Jeweils mit Originalverweis, tatsächlichem Prüfstand und Einladung zur Gegenprobe. Freigegeben durch Dennis Christian Großer am 29.12.2026; private Blaupausen bleiben intern.
