@@ -1,0 +1,37 @@
+`29.12.2026	GroRätsel – Eigene Rätselecke	Navi	GroTeck Hausmeisterservice	Forschung`
+
+# GroRätsel – meine Rätselecke
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+Willkommen in der Rätselecke von GroTeck. Die Aufgaben sind als einzelne Bausteine organisiert. Öffne eine Frage, lies die Bedingungen und probiere selbst einen Lösungsweg. Die verlinkten Originale enthalten den jeweiligen bisherigen Prüfstand. Hier werden nur bereits öffentliche Quellen und die ausdrücklich am 29.12.2026 freigegebene Rätselecke zusammengestellt.
+
+## Eigene 12 Arbeitskennungen – Rätsel und Modellfragen
+
+| Original | Gesucht | Gegeben | Bezug und Prüfung | Ergebnis / Grenze |
+|---|---|---|---|---|
+| [R-01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-01/README.md) | Wann ist die Menge nach dem Zusammenfügen gleich der Summe? | Zwei endliche disjunkte einzeln gezählte Listen | Addition der Anzahlen; Gegenbeispiel Anzahl² bei bloßer Erhaltung | Formal begrenzte Teilantwort, UP-O-09 offen |
+| [R-02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-02/README.md) | Folgt die Fünfeckform ohne geometrische Zusatzvorgabe? | Ganzzahlige Bausteine und Modell B | Regelmäßigkeit und reelle Kosinus-/Grenzwertbedingung unabhängig nachweisen | Öffentlicher Entwurf; keine Freigabe von Modell B |
+| [R-03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-03/README.md) | Welche Zwischenbezüge bleiben zwischen zwei festgelegten Grenzzahlen? | Zwischenzahlen, symmetrisches Paar | Abstand/Summe im abgegrenzten Modell prüfen | Begrenzte formale Antwort, keine allgemeine Lernregel |
+| [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-04/README.md) | Kann aus einem Ergebnis das ursprüngliche Gegebene eindeutig bestimmt werden? | Abbildung und Definitionsbereich | Injektivität und Rückweg; Kollision als Gegenfall | Begrenzte formale Antwort; Quersumme kein allgemeiner Rückweg |
+| [R-05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-05/README.md) | Welche zulässige Folge führt im festen Modell mit minimalen Einheitskosten zurück? | Acht Positionen, S/T-Schritte, Länge bis 3 | Alle Kandidaten prüfen, Einheitskosten | STS im definierten Modell eindeutig; allgemeine Übertragbarkeit offen |
+| [R-06](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-06/README.md) | Unter welchen Kopplungsbedingungen entsteht eine bestimmte Form? | Ringrichtungen, Schnittregeln und räumliche Modelle | Lage, Drehung, tatsächliche Berührung und Lernwirkung getrennt prüfen | Dokumentierter Modellbericht; keine fachliche Abnahme |
+| [R-07](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-07/README.md) | Welche Zahlbeziehung gilt über die Beispiele hinaus? | Primfaktoren, teilerfremde Zahlen, ABC-Bezug | Allgemeine Größenabschätzung mit Originalbedingungen | Beispiele und Übersetzung; ABC-Beweis nicht beansprucht |
+| [R-08](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-08/README.md) | Welche Bedeutung ist jeder benannten Position zugeordnet? | Positionen 2,3,4,5 | Definition prüfen, weitere Positionen nicht erraten | 2 Unterschied, 3 Bezug, 4 Änderung, 5 Ordnung intern abgenommene Definition; kein allgemeiner Satz |
+| [U01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U01/README.md) | Reicht die vorhandene Darstellung aus, um genau die gesuchte Information zu bestimmen? | Darstellung H und Frage Q | H(x)=H(y) ⇒ Q(x)=Q(y); Kollision gegenprüfen | Begrenzte Abnahme, mathematisches Hinreichendkeitskriterium; keine automatische Auswahl |
+| [U02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U02/README.md) | Welche zusätzliche Voraussetzung macht die Erhaltung zur Addition? | Erhaltung, Minimalprinzip und disjunkte endliche Listen | R-01 Gegenmodell Anzahl² und disjunkter Sonderfall | Teilantwort über R-01, nicht doppelt als Entdeckung zählen |
+| [U03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U03/README.md) | Wann führt eine Zerlegung zu genau einem Urbild, mehreren oder keinem? | Zerlegungsregel und Zusatzinformation | Existenz und Eindeutigkeit getrennt; Summe allein kann mehrdeutig sein | Begrenzte Teilantwort; r+24q mit 0≤r<24 eindeutig rückführbar |
+| [U04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U04/README.md) | Wann bleibt eine Struktur bei Wechsel der Fachsicht wirklich gleich? | Zwei Graphen mit definierten Beziehungen | Isomorphie prüfen; Sechserring ≠ zwei getrennte Dreierringe | Endlicher Modellbeweis, fachübergreifende Eignung offen |
+
+## Weitere Rätsel und Prüfbeispiele
+
+- [Sudoku – ein konkretes 9×9-Beispiel, vollständig gelöst und unabhängig gegengeprüft](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroSudoku.md).
+- [Alle 19 Arbeitskennungen und acht weitere Prüfdokumente](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md), mit ausgewiesener Grenze; kein Beweis von P=NP oder der anderen offenen Millennium-Probleme.
+- [Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) und [formaler Teilverbund](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroRaetselVerbund.md).
+- [Die sieben Millennium-Arbeitsübersetzungen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Sieben-Uebersetzungen.md) – Forschung und extern gelöster Kontrollfall, keine Behauptung einer eigenen allgemeinen Lösung.
+- [GroUniversalformel](https://doi.org/10.5281/zenodo.25754389) – modularer Arbeitsrahmen. [34 mathematische Teilgebiete](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Fachgebiete-34.md).
+
+**Rückweg:** [GroRätsel](README.md) · [GroTeck Hausmeisterservice](https://groteck.de/) · [Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md). Die Freigabe betrifft diese Rätselecke, nicht private Forschungsunterlagen oder neue fachliche Abnahmen. Hinweis: R- und U-Kennungen sind Arbeitsbezüge; bestätigte Teilantworten sind nicht mit abgeschlossenen allgemeinen Problemen gleichzusetzen.
+
+`29.12.2026	GroRätsel – Eigene Rätselecke	Navi	GroTeck Hausmeisterservice	Forschung`
+Dennis Christian Großer · ORCID 0009-0001-0727-9505
