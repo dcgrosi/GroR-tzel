@@ -43,3 +43,21 @@ Dennis Christian Großer · ORCID 0009-0001-0727-9505
 
 
 **Weiterforschen:** [Offene Forschungsfragen – zum Mitforschen](Offene-Forschungsfragen.md). Dort sind die offenen Kerne und die 31 offenen fachübergreifenden Querfragen einzeln verlinkt; bestätigte Teilergebnisse bleiben hier in ihrem ursprünglichen Kontext.
+
+
+## Fachbegriffe der eigenen Rätsel
+
+- **R-01:** Additivität endlicher Kardinalitäten; Inklusions-Exklusions-Prinzip.
+- **R-02:** Goldener Schnitt; regelmäßiges Fünfeck; geometrische Konstruktion.
+- **R-03:** Spiegelung (Involution); Fixpunkt; arithmetisches Mittel.
+- **R-04:** Injektivität; Linksinverse; Umkehrabbildung auf dem Bild.
+- **R-05:** Kürzester Weg; gewichteter Cayley-Graph und Wortmetrik.
+- **R-06:** Dynamische Systeme; räumliche Einbettung; Helix/Doppelhelix; Rückkopplung.
+- **R-07:** Euklidischer Algorithmus; Teilerfremdheit; ABC-Vermutung.
+- **R-08:** Semantische Zuordnung; Positionsindex; Definitionsfrage.
+- **U01:** Faser-Kriterium; Faktorisierung einer Zielfunktion.
+- **U02:** Additive Mengenfunktion; normiertes Zählmaß; Inklusions-Exklusions-Prinzip.
+- **U03:** Urbild/Faser einer Abbildung; Existenz und Eindeutigkeit; Zusatzinformation.
+- **U04:** Graphisomorphie; Isomorphie relationaler Strukturen; Struktur- und Invariantenerhalt.
+
+Die Fachbegriffe sind Suchbezüge, keine Umbenennung der eigenen Fragen oder Behauptung neuer Entdeckungen. Vollständiger [offener Forschungswegweiser](Offene-Forschungsfragen.md#fachnamen-und-suchbegriffe-zu-den-eigenen-rätseln).
