@@ -40,3 +40,6 @@ Dennis Christian Großer · ORCID 0009-0001-0727-9505
 ## Fachübergreifende Rätsel – mehr als Mathematik
 
 [Alle 27 öffentlichen Wissenschaftsbereiche einzeln auswählen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fachregister.md) · [351 Fachpaarfragen mit Originalbezug und Prüfstatus](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Darunter Physik, Chemie, Biologie, Philosophie, Astronomie, Psychologie und weitere Fachbereiche. Es handelt sich um Arbeitsfragen und Suchbezüge, nicht um 351 bestätigte Lösungen. Weitere interne Originalfragen bleiben separat.
+
+
+**Weiterforschen:** [Offene Forschungsfragen – zum Mitforschen](Offene-Forschungsfragen.md). Dort sind die offenen Kerne und die 31 offenen fachübergreifenden Querfragen einzeln verlinkt; bestätigte Teilergebnisse bleiben hier in ihrem ursprünglichen Kontext.
