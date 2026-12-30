@@ -83,3 +83,6 @@ Rückweg: [GroRätsel](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetseleck
 
 ## Öffentliche mathematische Teillösungen – 30.12.2026
 [Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
+
+## Nachtrag 30.12.2026 · Zwei formale Teilantworten
+[Minimale Additionsregeln und Kindringindex](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Addition-Kindring-Teilantworten.md): R-01/U02 exakt unter den zwei definierten Regeln auf Nat; R-06/U01/U03/R-04 minimale ternäre Kindringkennung bei fester Nichtnull-Elternbahn und Verschiebungsmodell. [PR #86](https://github.com/dcgrosi/GroTeckMathe/pull/86) mit 14 neuen Lean-Sätzen, 43/43 Dateien grün. Allgemeine arithmetische Hebung noch nicht formalisiert; keine räumliche oder Millennium-Lösung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
