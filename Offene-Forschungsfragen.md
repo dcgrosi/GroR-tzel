@@ -126,3 +126,6 @@ Für die 31 Querfragen sind beide Fachgebiete bereits einzeln benannt; eine fach
 ## Aktueller Prüfanschluss 29.12.2026 (PR #81)
 
 [Freigegebener Ketten-Schatten-Nachtrag mit Fachbegriffen, Prüfgrenzen und Rückwegen](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md#nachtrag-29122026--ketten-und-schatten-pr-81). 34/34 Lean-Dateien im Hauptzweig geprüft; keine allgemeine Rätsellösung und kein geänderter Offenstatus. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial.
+
+## Nachtrag 30.12.2026 · Zwei formale Teilantworten
+[Minimale Additionsregeln und Kindringindex](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Addition-Kindring-Teilantworten.md): R-01/U02 exakt unter den zwei definierten Regeln auf Nat; R-06/U01/U03/R-04 minimale ternäre Kindringkennung bei fester Nichtnull-Elternbahn und Verschiebungsmodell. [PR #86](https://github.com/dcgrosi/GroTeckMathe/pull/86) mit 14 neuen Lean-Sätzen, 43/43 Dateien grün. Allgemeine arithmetische Hebung noch nicht formalisiert; keine räumliche oder Millennium-Lösung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
