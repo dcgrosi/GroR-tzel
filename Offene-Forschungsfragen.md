@@ -173,3 +173,8 @@ Alle Berichte sind öffentlich (CC BY 4.0), Originaldateien per Prüfsumme abgeg
 Register-Rückwege: [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) · [Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Offene-Forschungsfragen.md) · [Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) · [Teilübersicht](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md) · [öffentliches Autorenprofil](https://github.com/dcgrosi/dcgrosi/blob/main/README.md).
 
 30.12.2026 · GT-DOI-RUECKWEG-3012 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial · öffentliche Modellprüfberichte; Originale und Beweisgrenzen erhalten.
+
+
+### 31.12.2026 – Fachnamen und geprüfte Teilresultate
+
+[Öffentlicher Fachnamen-Prüfzettel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md): Collatz-Vermutung (zwei lokale Schrittidentitäten), Primzahlzwillinge (notwendige Mittelpunktsbedingung), Quadratdifferenz (algebraische Identität; Bezug zur ABC-Vermutung, kein Beweis der ABC-Vermutung) sowie acht Spiegelmitten-Sätze (Affine Spiegelung, Fibonacci-Rekursion, Cassini-Identität, Punktspiegelung). 4/4 und 8/8 Lean-Deklarationen in getrennten privaten GitLab-Prüfläufen erfolgreich. Die drei allgemeinen Vermutungen bleiben offen; keine neue vollständige Rätsellösung. Forschungsbezug: Dennis Christian Großer, ORCID 0009-0001-0727-9505.
