@@ -2,36 +2,22 @@
 
 # GroRätsel
 
-Projektzuordnung: Dennis C. Großer.  
-Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+![GroTeck – GroR-tzel](GroTeck-Vorschau.png)
 
-![GroTeck – GroRätsel](GroTeck-Vorschau.png)
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
 
+Offene Forschungsfragen und Rätsel in einer gemeinsamen Grundsprache; eigene Rätsel, Mathematik und fachübergreifende Querfragen.
 
-## Herkunft und Rückweg
+**Sichtbarkeit:** öffentlich · **Prüfstatus:** Öffentliche Modell- und Teilantworten getrennt von offenen Fragen; keine allgemeine Millennium-Lösung beansprucht.
 
-Der am 01.09.2026 gegründete [GroTeck Hausmeisterservice](https://groteck.de/) ist der betriebliche Ursprung der eigenen GroTeck-Projekte. GroRätsel gehört zum Forschungsbereich.
+## Einstieg
 
-[Zurück zum Hausmeisterservice und zur Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [Mathematik und Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md)
+[Die eigene Rätselecke](Raetselecke.md) · [Offene Forschungsfragen](Offene-Forschungsfragen.md) · [Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [Teilantworten](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md).
 
-Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+**Herkunft und Rechte:** [Forschungs-ID](FORSCHUNGS-ID.md).
 
-29.12.2026	Überschrift und Rückweg korrigiert; ORCID erhalten	Navi	GroTeck	GroRätsel
+**Rückweg:** [Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroR-tzel/blob/3595e2f6f71c03f9b341ddabe6b5a38ebcd823e840637b275850cd7b5070019a/README.md).
 
+Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
-## Rätsel in einer gemeinsamen Grundsprache
-
-[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
-
-
-## [Die eigene Rätselecke öffnen](Raetselecke.md)
-
-12 eigene R- und U-Arbeitskennungen als einzelne anklickbare Rätsel mit ihrem tatsächlichen Prüfstatus. Weitere Prüffälle und die Allgemeine Forschungsfrage sind über die bereits öffentlichen Originale erreichbar. Freigegeben durch Dennis am 29.12.2026.
-
-
-[GroUniversalformel – freigegebener Forschungsverbund](https://github.com/dcgrosi/GroTeckMathe/tree/main/Forschungsverbund): 34 Fachmodule, sieben Millennium-Arbeitsmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Prüfungen und Box-1-Übersetzungstabelle. Keine allgemeine Lösung eines offenen Millennium-Problems; [Basisbericht DOI](https://doi.org/10.5281/zenodo.25754389) · [ORCID Dennis Christian Großer](https://orcid.org/0009-0001-0727-9505).
-
-
-## [Offene Forschungsfragen – zum Mitforschen](Offene-Forschungsfragen.md)
-
-Sechs Millennium-Arbeitsfragen ohne beanspruchte Lösung, zwölf eigene Arbeitskennungen mit offenen Kernen, 31 ausdrücklich offene fachübergreifende Querfragen und weitere bisher öffentlich dokumentierte Ansätze. Jeweils mit Originalverweis, tatsächlichem Prüfstand und Einladung zur Gegenprobe. Freigegeben durch Dennis Christian Großer am 29.12.2026; private Blaupausen bleiben intern.
+31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	GroR-tzel
